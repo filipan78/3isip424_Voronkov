@@ -1,0 +1,27 @@
+<Page x:Class="WpfApp4.Step2Page"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Шаг 2">
+
+    <StackPanel Margin="20">
+        <TextBlock Text="Цвет и дополнительные опции" FontSize="22" FontWeight="Bold" Foreground="#1F3A5F" Margin="0,0,0,15"/>
+
+        <TextBlock Text="Цвет кузова:" FontSize="15" Margin="0,5,0,5" TextWrapping="Wrap"/>
+        <ComboBox x:Name="ColorBox" SelectionChanged="ColorBox_SelectionChanged"/>
+
+        <TextBlock Text="Дополнительные опции:" FontSize="15" Margin="0,5,0,5" TextWrapping="Wrap"/>
+        <CheckBox x:Name="Option1Box" Click="Option_Click"/>
+        <CheckBox x:Name="Option2Box" Click="Option_Click"/>
+        <CheckBox x:Name="Option3Box" Click="Option_Click"/>
+        <CheckBox x:Name="Option4Box" Click="Option_Click"/>
+        <CheckBox x:Name="Option5Box" Click="Option_Click"/>
+
+        <TextBlock x:Name="PriceInfo" FontSize="15" Margin="0,5,0,5" TextWrapping="Wrap"/>
+        <TextBlock x:Name="TotalText" FontSize="18" FontWeight="Bold" Foreground="#1B7F3B" Margin="0,10,0,10"/>
+
+        <StackPanel Orientation="Horizontal">
+            <Button Content="Назад" Click="Back_Click"/>
+            <Button Content="Далее" Click="Next_Click"/>
+        </StackPanel>
+    </StackPanel>
+</Page>

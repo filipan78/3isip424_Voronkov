@@ -1,0 +1,28 @@
+<Page x:Class="WpfApp4.Step5Page"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Шаг 5">
+
+    <StackPanel Margin="20">
+        <TextBlock Text="Оформление заявки" FontSize="22" FontWeight="Bold" Foreground="#1F3A5F" Margin="0,0,0,15"/>
+
+        <TextBlock Text="Имя (минимум 2 символа):" FontSize="15" Margin="0,5,0,5" TextWrapping="Wrap"/>
+        <TextBox x:Name="NameBox" MaxLength="50" TextChanged="TextBox_TextChanged"/>
+
+        <TextBlock Text="Телефон (только цифры, от 10 до 15):" FontSize="15" Margin="0,5,0,5" TextWrapping="Wrap"/>
+        <TextBox x:Name="PhoneBox" MaxLength="15" TextChanged="TextBox_TextChanged"/>
+
+        <TextBlock Text="Электронная почта (например, ivan@mail.ru):" FontSize="15" Margin="0,5,0,5" TextWrapping="Wrap"/>
+        <TextBox x:Name="EmailBox" MaxLength="50" TextChanged="TextBox_TextChanged"/>
+
+        <TextBlock x:Name="ErrorText" FontSize="15" Margin="0,5,0,5" TextWrapping="Wrap" Foreground="#B00020"/>
+
+        <TextBlock Text="Ваш автомобиль:" FontSize="18" FontWeight="Bold" Foreground="#1B7F3B" Margin="0,10,0,10"/>
+        <TextBlock x:Name="SummaryText" FontSize="15" Margin="0,5,0,5" TextWrapping="Wrap"/>
+
+        <StackPanel Orientation="Horizontal">
+            <Button Content="Назад" Click="Back_Click"/>
+            <Button x:Name="SendButton" Content="Оформить заявку" Click="Send_Click" IsEnabled="False"/>
+        </StackPanel>
+    </StackPanel>
+</Page>
